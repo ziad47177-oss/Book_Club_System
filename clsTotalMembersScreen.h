@@ -15,8 +15,11 @@ public :
 		cout << "\t\tTotal Members Screen\n";
 		cout << "==========================================================\n";
 
-		cout << "\nWill be executed Soon\n";
+		cout << "\n\nTotal Members : \n";
+		cout << "---------------------------------------\n";
+
+		cout << "\nTotal Members : " << Members.Size() << endl;
+
 	}
 
 };
-
