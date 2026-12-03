@@ -16,7 +16,11 @@ public :
 		cout << "\t\tDisplay All Members Screen\n";
 		cout << "==========================================================\n";
 
-		cout << "\nWill be executed Soon\n";
+		cout << "\n\nDisplay All Members : \n";
+		cout << "-------------------------------------------------------------------------------------\n";
+
+		Members.Display();
+
 	}
 
 };
