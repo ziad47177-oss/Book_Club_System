@@ -1,5 +1,6 @@
 #pragma once
 #include <iostream>
+#include <string>
 
 using namespace std;
 class clsInputValidate
@@ -62,5 +63,14 @@ public:
 		return num;
 	}
 
+
+	static string ReadString() {
+		string S1 = "";
+		getline(cin >> ws, S1);
+		return S1;
+	}
+
+
 };
+
 
